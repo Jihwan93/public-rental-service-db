@@ -1,3 +1,10 @@
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/banner_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/banner_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner_wide_dark.svg">
+  <img src="docs/images/banner_wide_light.svg" width="100%" alt="대여에 일조: 생애주기 기반 공공 대여 서비스 DB">
+</picture>
+
 # 대여에 일조: 생애주기 기반 공공 대여 서비스 DB
 
 | | |
@@ -6,7 +13,19 @@
 | **본인 역할** | 5인 팀 팀장, 15개 테이블 데이터 입력, 쿼리 보완, 최종 보고서의 쿼리 소개 작성 |
 | **핵심 결과** | **테이블 37개, 컬럼 160개, 외래키 39개** 설계 / 분석 쿼리 **57개 설계, 대표 10개 공개** |
 
-![도메인 구조](docs/images/schema_domains.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/kpi_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/kpi_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/kpi_wide_dark.svg">
+  <img src="docs/images/kpi_wide_light.svg" width="100%" alt="핵심 결과. 테이블 설계: 37개 (컬럼 160개, 외래키 39개). 분석 쿼리 설계: 57개 (팀 공동, 대표 10개 공개). Oracle 21c 실행 확인: 14개 (원본 10, 수정본 4, 가상 데이터)">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/schema_domains_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/schema_domains_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/schema_domains_wide_dark.svg">
+  <img src="docs/images/schema_domains_wide_light.svg" width="100%" alt="도메인 구조: 37개 테이블을 생애주기, 물품, 고객·예약·대여 등 8개 영역으로 구성">
+</picture>
 
 ## 문제 정의
 - 필요한 물품은 나이와 가족 상황에 따라 달라짐
@@ -45,7 +64,12 @@
 - 행 수는 저장소의 가상 데이터로 Oracle 21c에서 실행한 결과
 - **06번 원본은 결과 0건:** 수리 이력이 있는 물품만 찾는 조건이 들어 있어, 조건에 맞는 미끄럼틀이 빠짐
 
-![4번 쿼리 결과](docs/images/top_category_by_lifecycle.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/top_category_by_lifecycle_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/top_category_by_lifecycle_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/top_category_by_lifecycle_wide_dark.svg">
+  <img src="docs/images/top_category_by_lifecycle_wide_light.svg" width="100%" alt="4번 쿼리 결과: 생애주기별 연결 중분류의 최다 대여 항목. 성인/장년기 공구/자재 294회 등">
+</picture>
 
 위 그림은 프로젝트 당시 입력한 데이터의 결과이므로 실제 대여 수요를 뜻하지 않습니다.
 
